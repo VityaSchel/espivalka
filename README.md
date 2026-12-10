@@ -7,7 +7,7 @@ Unofficial Espit Chupitos 629 shots tracker for Spain. Not affiliated with or en
 ## Download
 
 - **Android**: [apk](https://git.hloth.dev/hloth/espivalka/releases) · [Google Play](https://play.google.com/store/apps/details?id=dev.hloth.espivalka)
-- **iOS**: [App Store](https://apps.apple.com/us/app/espivalka/id6838293832) · ~~[AltStore PAL (soon)](https://altstore.io/source/git.hloth.dev/hloth/espivalka/raw/branch/main/altstore/source.json?app=dev.hloth.espivalka)~~ · [ipa](https://git.hloth.dev/hloth/espivalka/releases)
+- **iOS**: [App Store](https://apps.apple.com/us/app/espivalka/id6838293832) · [AltStore PAL](https://altstore.io/source/git.hloth.dev/api/packages/hloth/altstore/source.pal.json?app=dev.hloth.espivalka) · [AltStore Classic](altstore-classic://source?url=https://git.hloth.dev/api/packages/hloth/altstore/source.json) · [ipa](https://git.hloth.dev/hloth/espivalka/releases)
 
 ## Privacy
 
